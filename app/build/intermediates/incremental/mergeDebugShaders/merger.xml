@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet config="main" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/mnt/01DC71BD9F6646B0/Study/2025.1/MobilePro/Practice/Android_BTVN_23122025_Bai2-main/app/src/main/shaders"/></dataSet><dataSet config="debug" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/mnt/01DC71BD9F6646B0/Study/2025.1/MobilePro/Practice/Android_BTVN_23122025_Bai2-main/app/src/debug/shaders"/></dataSet></merger>

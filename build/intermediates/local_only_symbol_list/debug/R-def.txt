@@ -1,0 +1,20 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_file
+drawable ic_folder
+drawable ic_image_file
+drawable ic_text_file
+id action_new_file
+id action_new_folder
+id detailsTextView
+id iconImageView
+id imageView
+id nameTextView
+id recyclerViewFiles
+id textContentView
+layout activity_file_manager
+layout activity_image_viewer
+layout activity_text_viewer
+layout item_file
+menu menu_file_manager
+string app_name

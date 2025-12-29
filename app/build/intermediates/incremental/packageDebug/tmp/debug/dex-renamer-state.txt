@@ -1,0 +1,10 @@
+#Mon Dec 29 23:22:14 ICT 2025
+base.0=/mnt/01DC71BD9F6646B0/Study/2025.1/MobilePro/Practice/Android_BTVN_23122025_Bai2-main/app/build/intermediates/dex/debug/mergeExtDexDebug/classes.dex
+base.1=/mnt/01DC71BD9F6646B0/Study/2025.1/MobilePro/Practice/Android_BTVN_23122025_Bai2-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/0/classes.dex
+base.2=/mnt/01DC71BD9F6646B0/Study/2025.1/MobilePro/Practice/Android_BTVN_23122025_Bai2-main/app/build/intermediates/dex/debug/mergeProjectDexDebug/12/classes.dex
+path.0=classes.dex
+path.1=0/classes.dex
+path.2=12/classes.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex
+renamed.2=classes3.dex
